@@ -4,6 +4,10 @@ An AI inventory agent for small multi-branch retailers. Every morning it forecas
 
 **Try it live:** https://stockrescue-hypersall.streamlit.app
 
+## 📸 Screenshots
+![Home](home.png)
+![Product page](product.png)
+
 ## ✨ Features
 - **Morning report:** what will run out, and today's suggestions.
 - **Product status:** running low, thriving, slow-moving, dead stock.
@@ -45,3 +49,5 @@ Font: **IBM Plex Sans Arabic** (Medium for titles, Regular for text).
 - Areej Alasiri
 - Sarah Mohammed
 - Lina Alnami
+
+
