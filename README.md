@@ -46,9 +46,9 @@ Font: **IBM Plex Sans Arabic** (Medium for titles, Regular for text).
 3. `streamlit run app.py`
 
 ## 👥 Team
-- Layan Al Mashhour
-- Areej Alasiri
-- Sarah Mohammed
-- Lina Alnami<img 
-
+## 👥 Team
+- [Layan Almashhour](https://github.com/LayanAlmashhourCodes)
+- [Areej Alassiri](https://github.com/AryjAlassiri)
+- [Sarah Mohammed](https://github.com/sara-mohamedQ)
+- [Lina Alnami](https://github.com/linaalnami)
 
